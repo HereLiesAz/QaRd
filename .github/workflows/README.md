@@ -13,7 +13,6 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 | --- | --- | --- |
 | QaRd Android GitHub Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fandroid-github-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fandroid-github-release.yml&view=run) |
 | QaRd Android Play Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fandroid-play-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fandroid-play-release.yml&view=run) |
-| Merged Build &amp; Release | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fbuild.yml)](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fbuild.yml&view=run) |
 | Java CI with Gradle | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fgradle.yaml)](https://workflows.hereliesaz.workers.dev/outcome/1034746740?workflow=.github%2Fworkflows%2Fgradle.yaml&view=run) |
 
 <!-- central-workflow-outcomes:end -->
